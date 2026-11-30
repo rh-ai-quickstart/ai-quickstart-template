@@ -90,8 +90,8 @@
 > This helps users see the value before deploying. Many users don't have immediate access to deployment environments, so demos are crucial.
 >
 > **Example:**
-> - [Try the interactive demo](https://arcade.example.com/your-demo)
-> - [Watch the 3-minute walkthrough](https://youtube.com/example)
+> - [Try the interactive demo](https://example.com/interactive-demo-link)
+> - [Watch the 3-minute walkthrough](https://example.com/demo-video)
 
 ### Architecture diagrams
 
